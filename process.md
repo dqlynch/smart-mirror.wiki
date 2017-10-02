@@ -35,3 +35,34 @@ Wrote the UI for the mirror. Neither of us had used any python GUI frameworks be
 Izak: More work on the UI. Making everything pretty, getting weather icons, and fixing weather to update periodically. 
 Dylan: Changing UI to read memes from a local directory so another process could update/control the memes without having to interact with the UI endpoints.
 ![ui-good](https://github.com/dqlynch/smart-mirror/blob/master/docimgs/20170923_223408.jpg)
+
+### Saturday 11PM - 2AM
+Hardware time!
+Planned out the frame, sawed 2x4's and plywood to size, and hacked apart the monitor to get rid of protruding stuff. Ever tried to saw through a monitor frame with a handsaw in a parking lot at 1AM?
+![hardware mock assemble](https://github.com/dqlynch/smart-mirror/blob/master/docimgs/20170924_004739.jpg)
+
+### Saturday 2AM - 4AM
+Assembly!
+Screwed the frame together, and quickly realized we couldn't screw our planned attachment into the monitor supports. Replanning. Ended up building cross supports to lock it into place flush with the front. Attached plywood, made sure we didn't break the monitor in the process, and tested!
+Front:
+![a](https://github.com/dqlynch/smart-mirror/blob/master/docimgs/20170924_031512.jpg)
+
+The back is kinda ugly:
+![Back](https://github.com/dqlynch/smart-mirror/blob/master/docimgs/20170924_031512.jpg)
+
+### Saturday 4AM - 10AM
+Almost done. Just needed to go buy some command strips to attach the mirror to the front. Sleeeeeep time.
+![](https://github.com/dqlynch/smart-mirror/blob/master/docimgs/20170923_215301.jpg)
+
+### Saturday 10AM - 12PM
+Finished! Assembled, and brought down to the demo.
+![set up at expo](https://github.com/dqlynch/smart-mirror/blob/master/docimgs/20170924_144402.jpg)
+
+Expo was pretty bright.
+![aoe](https://github.com/dqlynch/smart-mirror/blob/master/docimgs/20170924_141106.jpg)
+
+In the dark:
+![final](https://github.com/dqlynch/smart-mirror/blob/master/docimgs/20170927_155410.jpg)
+
+New meme:
+![ne](https://github.com/dqlynch/smart-mirror/blob/master/docimgs/20170927_155502.jpg)
