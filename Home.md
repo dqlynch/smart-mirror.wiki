@@ -2,3 +2,5 @@ Our smart mirror is a 2-way mirror in front of a stripped down monitor, both mou
 Everything was planned, written, assembled, hacked apart, and put together during a 36 hour period during MHacks X.
 
 ![mirror_img](https://github.com/dqlynch/smart-mirror/blob/master/docimgs/20170927_155410.jpg)
+
+[Here's how we made it.](https://github.com/dqlynch/smart-mirror/wiki/process)
